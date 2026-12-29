@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**eric-hermosis/eric-hermosis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Eric, a physics graduate who used to spend most of his time turning mathematics and physics into software.
 
-Here are some ideas to get you started:
+You can find my earlier programming projects on my [old GitHub account](https://github.com/eric-m-cardozo).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+These days, I spend some of my spare time developing *Cybernetics*, a theoretical framework that seeks to explain artificial learning and inference through thermodynamics and Hamiltonian mechanics.
+
+## Connect
+
+If you're interested in my work, feel free to reach out.
+
+- **Email:** <eric.hermosis@gmail.com>
+- **LinkedIn:** [eric-hermosis](https://www.linkedin.com/in/eric-hermosis/)
